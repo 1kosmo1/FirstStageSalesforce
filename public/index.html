@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <META HTTP-EQUIV="Content-type" CONTENT="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    
+    <title>WebToLead</title>
+</head>
+<body>
+    <div class="wrapper">
+        <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00Dfj00000QPzSj" method="POST">
+
+            <input type=hidden name='captcha_settings' value='{"keyname":"WebToLead","fallback":"true","orgId":"00Dfj00000QPzSj","ts":""}'>
+            <input type=hidden name="oid" value="00Dfj00000QPzSj">
+            <input type=hidden name="retURL" value="https://webtolead-4e0f8.web.app">
+
+            <legend>Create Lead</legend>
+
+            <div class="form__block">
+                <label for="company">Company</label> <span class="error" id="error_company"></span>
+                <input  id="company" maxlength="40" name="company" size="20" type="text" />
+            </div>
+            <div class="form__block">
+                <label for="first_name">First Name</label> <span class="error" id="error_fname"></span>
+                <input  id="first_name" maxlength="40" name="first_name" size="20" type="text" />
+            </div>
+            <div class="form__block">
+                <label for="last_name">Last Name</label> <span class="error" id="error_lname"></span>
+                <input  id="last_name" maxlength="80" name="last_name" size="20" type="text"/>
+            </div>
+            <div class="form__block">
+                <label for="email">Email</label> <span class="error" id="error_email"></span>
+                <input  id="email" maxlength="80" name="email" size="20" type="email"/>
+            </div>
+            <div class="form__block">
+                <label for="phone">Phone</label> <span class="error" id="error_phone"></span>
+                <input  id="phone" maxlength="40" name="phone" size="20" type="tel"/>
+            </div>
+            <div class="form__block">
+                <label for="products">Products</label>
+                <select name="00Nfj00003jlArh" id="products">
+                    
+                </select>
+            </div>
+
+            <div class="g-recaptcha" data-sitekey="6LcrTAstAAAAAFwEtZRvbRQsNLfRQFtihsgeb_bV"></div>
+
+            <input type="submit" name="submit">
+        </form>
+    </div>
+    
+</body>
+<script src="data.js"></script>
+<script src="validation.js"></script>
+<script src="https://www.google.com/recaptcha/api.js"></script>
+<script>
+        function timestamp() { var response = document.getElementById("g-recaptcha-response"); if (response == null || response.value.trim() == "") {var elems = JSON.parse(document.getElementsByName("captcha_settings")[0].value);elems["ts"] = JSON.stringify(new Date().getTime());document.getElementsByName("captcha_settings")[0].value = JSON.stringify(elems); } } setInterval(timestamp, 500); 
+</script>
+</html>
+
+
+
+

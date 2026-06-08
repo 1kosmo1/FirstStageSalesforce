@@ -1,0 +1,85 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+body{
+    background: rgb(239, 239, 239);
+    height: 100vh;
+}
+
+.wrapper{
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.error{
+    color: red;
+    font-size: 10px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 20px 50px;
+    border-radius: 25px;
+    border: 1px solid black;
+    width: 400px;
+}
+
+select,
+input[type="submit"],
+input[type="text"],
+input[type="email"],
+input[type="tel"]{
+    border-radius: 10px;
+    padding: 10px 15px;
+    outline: none;
+    border: 1px solid rgb(174, 174, 174);
+}
+
+select,
+input[type="submit"]{
+    cursor: pointer;
+}
+
+legend{
+    margin-bottom: 10px;
+    font-size: 20px;
+    text-align: center;
+}
+
+.form__block{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+    gap: 7px;
+}
+
+label{
+    font-size: 16px;
+    font-weight: bold;
+}
+
+input[type="text"]{
+}
+
+input[type="submit"]{
+    margin-top: 15px;
+    border: 1px solid rgb(85, 85, 85);
+    font-size: 18px;
+    transition: .3s background;
+}
+
+input[type="submit"]:hover{
+    background: rgb(219, 219, 219);
+    transition: .3s background;
+}
+
+select{
+    padding: 10px;
+}

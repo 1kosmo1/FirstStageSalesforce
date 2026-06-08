@@ -1,0 +1,274 @@
+﻿{
+  "status": 0,
+  "result": {
+    "records": [
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LkuTQAS"
+        },
+        "Name": "Shipping Charge Product",
+        "ProductCode": null
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTdQAK"
+        },
+        "Name": "Carpets Hyundai",
+        "ProductCode": "HK007A1"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTeQAK"
+        },
+        "Name": "Carpets Kia",
+        "ProductCode": "HK008A2"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTfQAK"
+        },
+        "Name": "Carpets Lada",
+        "ProductCode": "L005A1"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTgQAK"
+        },
+        "Name": "Carpets Renault",
+        "ProductCode": "R008A1"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqThQAK"
+        },
+        "Name": "Carpets Skoda",
+        "ProductCode": "VAG010A2"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTiQAK"
+        },
+        "Name": "Carpets Volkswagen",
+        "ProductCode": "VAG009A1"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTjQAK"
+        },
+        "Name": "CFNA",
+        "ProductCode": "VAG007E4"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTkQAK"
+        },
+        "Name": "CFNB",
+        "ProductCode": "VAG008E5"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTlQAK"
+        },
+        "Name": "CFW",
+        "ProductCode": "VAG005E2"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTmQAK"
+        },
+        "Name": "CWVA",
+        "ProductCode": "VAG006E3"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTnQAK"
+        },
+        "Name": "CZCA",
+        "ProductCode": "VAG004E1"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqToQAK"
+        },
+        "Name": "G4FG",
+        "ProductCode": "HK006E2"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTpQAK"
+        },
+        "Name": "G4LC",
+        "ProductCode": "HK005E1"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTqQAK"
+        },
+        "Name": "H4M",
+        "ProductCode": "R007E3"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTrQAK"
+        },
+        "Name": "Hyundai Accent",
+        "ProductCode": "HK003C3"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTsQAK"
+        },
+        "Name": "Hyundai Solaris",
+        "ProductCode": "HK004C4"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTtQAK"
+        },
+        "Name": "K4M",
+        "ProductCode": "R006E2"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTuQAK"
+        },
+        "Name": "K7M",
+        "ProductCode": "R005E1"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTvQAK"
+        },
+        "Name": "Kia Rio",
+        "ProductCode": "HK001C1"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTwQAK"
+        },
+        "Name": "Kia Rio X-Line",
+        "ProductCode": "HK002C2"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTxQAK"
+        },
+        "Name": "Lada Vesta",
+        "ProductCode": "L001C1"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTyQAK"
+        },
+        "Name": "Lada Xray",
+        "ProductCode": "L002C2"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqTzQAK"
+        },
+        "Name": "Phone holder Xiaomi",
+        "ProductCode": "MI001A1"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqU0QAK"
+        },
+        "Name": "Renault Logan",
+        "ProductCode": "R001C1"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqU1QAK"
+        },
+        "Name": "Renault Logan Stepway",
+        "ProductCode": "R002C2"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqU2QAK"
+        },
+        "Name": "Renault Sandero",
+        "ProductCode": "R003C3"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqU3QAK"
+        },
+        "Name": "Renault Sandero Stepway",
+        "ProductCode": "R004C4"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqU4QAK"
+        },
+        "Name": "Skoda Rapid",
+        "ProductCode": "VAG003C3"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqU5QAK"
+        },
+        "Name": "VAZ-21129",
+        "ProductCode": "L004E2"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqU6QAK"
+        },
+        "Name": "VAZ-21179",
+        "ProductCode": "L003E1"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqU7QAK"
+        },
+        "Name": "Volkswagen Polo 2021",
+        "ProductCode": "VAG002C2"
+      },
+      {
+        "attributes": {
+          "type": "Product2",
+          "url": "/services/data/v66.0/sobjects/Product2/01tdN000008LqU8QAK"
+        },
+        "Name": "Volkswagen Polo Sedan",
+        "ProductCode": "VAG001C1"
+      }
+    ],
+    "totalSize": 33,
+    "done": true
+  },
+  "warnings": []
+}
