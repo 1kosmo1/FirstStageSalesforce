@@ -8,7 +8,13 @@ const phoneInput = document.getElementById('phone');
 function validateCompany(){
     let text = companyInput.value;
     const error = document.getElementById('error_company');
+    const companyRegex = /^[a-zA-Z]+$/;
 
+
+    if(!companyRegex.test(text)){
+        error.innerHTML = "The company name is incorrect.";
+        return false
+    }
     if(text === ''){
         error.innerHTML = 'This field is required!';
         return false;
@@ -26,7 +32,7 @@ function validateCompany(){
 function validateEmail(){
     let text = emailInput.value;
     const error = document.getElementById('error_email');
-    const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    const emailRegex = /^[a-zA-Z0-9]+@[a-zA-Z0-9]+\.com$/;
 
     if(text === ''){
         error.innerHTML = 'This field is required';
@@ -61,13 +67,13 @@ function validatePhone(){
 function validateFName(){
     let text = fnameInput.value;
     const error = document.getElementById('error_fname');
-    const nameRegex = /^[a-zA-Zа-яА-ЯёЁ]$/;
+    const nameRegex = /^[a-zA-Z]+$/;
 
     if(text === ''){
         error.innerHTML = 'This field is required';
         return false;
     }
-    if(nameRegex.test(text)){
+    if(!nameRegex.test(text)){
         error.innerHTML = 'The field format is incorrect.';
         return false;
     }
@@ -78,18 +84,29 @@ function validateFName(){
 function validateLName(){
     let text = lnameInput.value;
     const error = document.getElementById('error_lname');
-    const nameRegex = /^[a-zA-Zа-яА-ЯёЁ]$/;
+    const nameRegex = /^[a-zA-Z]+$/;
 
     if(text === ''){
         error.innerHTML = 'This field is required';
         return false;
     }
-    if(nameRegex.test(text)){
+    if(!nameRegex.test(text)){
         error.innerHTML = 'The field format is incorrect.';
         return false;
     }
 
     error.textContent = '';
+    return true;
+}
+
+function validateCaptcha() {
+    var response = grecaptcha.getResponse();
+    
+    if (response.length === 0) {
+        alert('Please pass the captcha!');
+        return false;
+    }
+    
     return true;
 }
 
@@ -100,7 +117,7 @@ emailInput.addEventListener('input',validateEmail);
 companyInput.addEventListener('input',validateCompany);
 
 document.addEventListener('submit', event => {
-    if(!validateCompany() || !validateFName() || !validateLName() || !validateEmail() || !validatePhone() || !validateFName() ){
+    if(!validateCompany() || !validateFName() || !validateLName() || !validateEmail() || !validatePhone() || !validateFName()  || !validateCaptcha()){
         event.preventDefault();
     }
     
