@@ -32,7 +32,7 @@ function validateCompany(){
 function validateEmail(){
     let text = emailInput.value;
     const error = document.getElementById('error_email');
-    const emailRegex = /^[a-zA-Z0-9]+@[a-zA-Z0-9]+\.com$/;
+    const emailRegex = /^[a-zA-Z0-9]+@(gmail|outlook|hotmail|yahoo|icloud|zoho)\.com$/;
 
     if(text === ''){
         error.innerHTML = 'This field is required';
